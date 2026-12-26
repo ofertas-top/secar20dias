@@ -2,4 +2,4 @@
 
 Página de vendas remodelada, com imagens geradas por IA e link de afiliada nos botões de compra.
 
-Site: https://ofertas-top.github.io/secar20dias/
+Site no ar (link para divulgar): https://ofertas-top.github.io/heleenaaxe00/secar20dias/
